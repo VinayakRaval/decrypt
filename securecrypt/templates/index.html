@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SecureCrypt Dashboard</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>🔐 SecureCrypt</h2>
+
+<ul>
+
+<li onclick="openTab('textTab')">Text Encryption</li>
+<li onclick="openTab('fileTab')">File Encrypt</li>
+<li onclick="openTab('qrTab')">QR Encryption</li>
+<li onclick="openTab('chatTab')">Secure Chat</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<!-- TEXT TAB -->
+
+<div id="textTab" class="tab active">
+
+<h2>Text Encryption</h2>
+
+<form method="POST">
+
+<textarea name="text" placeholder="Enter text here..."></textarea>
+
+<input type="password" id="password" placeholder="Enter password" onkeyup="checkPassword()">
+
+<div id="strength"></div>
+
+<div class="buttons">
+
+<button name="action" value="encrypt">Encrypt</button>
+<button name="action" value="decrypt">Decrypt</button>
+<button name="action" value="auto">Auto Detect</button>
+
+</div>
+
+</form>
+
+<div class="loader" id="loader"></div>
+
+<div class="result">
+
+<h3>Result</h3>
+
+<p>{{ result }}</p>
+
+</div>
+
+</div>
+
+
+<!-- FILE TAB -->
+
+<div id="fileTab" class="tab">
+
+<h2>Drag & Drop File Encryption</h2>
+
+<div class="drop-zone" id="drop-zone">
+
+Drop file here or click to upload
+
+<input type="file">
+
+</div>
+
+</div>
+
+
+<!-- QR TAB -->
+
+<div id="qrTab" class="tab">
+
+<h2>QR Encryption</h2>
+
+<input type="text" placeholder="Enter message">
+
+<button>Generate QR</button>
+
+</div>
+
+
+<!-- CHAT TAB -->
+
+<div id="chatTab" class="tab">
+
+<h2>Secure Chat</h2>
+
+<div class="chat-box">
+
+<p>User A: Hello</p>
+<p>User B: Encrypted Message...</p>
+
+</div>
+
+<input type="text" placeholder="Type message">
+
+<button>Send</button>
+
+</div>
+
+</div>
+
+<script src="/static/js/ui.js"></script>
+
+</body>
+
+</html>

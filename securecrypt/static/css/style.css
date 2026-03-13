@@ -1,0 +1,151 @@
+body{
+
+margin:0;
+font-family:'Orbitron',sans-serif;
+background:#0a0a0a;
+color:#00ff9c;
+
+display:flex;
+
+}
+
+.sidebar{
+
+width:220px;
+background:#000;
+height:100vh;
+padding:20px;
+
+border-right:2px solid #00ff9c;
+
+}
+
+.sidebar h2{
+
+text-align:center;
+
+}
+
+.sidebar ul{
+
+list-style:none;
+padding:0;
+
+}
+
+.sidebar li{
+
+padding:15px;
+cursor:pointer;
+
+}
+
+.sidebar li:hover{
+
+background:#00ff9c;
+color:black;
+
+}
+
+.main{
+
+flex:1;
+padding:40px;
+
+}
+
+.tab{
+
+display:none;
+
+}
+
+.tab.active{
+
+display:block;
+
+}
+
+textarea{
+
+width:100%;
+height:120px;
+background:black;
+color:#00ff9c;
+border:1px solid #00ff9c;
+padding:10px;
+
+}
+
+input{
+
+width:100%;
+padding:10px;
+margin-top:10px;
+background:black;
+color:#00ff9c;
+border:1px solid #00ff9c;
+
+}
+
+.buttons{
+
+margin-top:15px;
+
+}
+
+button{
+
+background:black;
+border:1px solid #00ff9c;
+color:#00ff9c;
+padding:10px 20px;
+margin:5px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#00ff9c;
+color:black;
+
+}
+
+.drop-zone{
+
+border:2px dashed #00ff9c;
+padding:40px;
+text-align:center;
+cursor:pointer;
+
+}
+
+.loader{
+
+border:5px solid #111;
+border-top:5px solid #00ff9c;
+border-radius:50%;
+width:40px;
+height:40px;
+animation:spin 1s linear infinite;
+display:none;
+
+}
+
+@keyframes spin{
+
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+
+}
+
+.chat-box{
+
+border:1px solid #00ff9c;
+height:200px;
+overflow:auto;
+padding:10px;
+margin-bottom:10px;
+
+}
